@@ -1,9 +1,8 @@
 # ❄️ Snow Crash
-(42 São Paulo)
+![42 São Paulo](https://img.shields.io/badge/42-São_Paulo-black)
 
 Available in: [🇺🇸 English](README.en.md)
 
-![42 São Paulo](https://img.shields.io/badge/42-São_Paulo-black)
 ![Security](https://img.shields.io/badge/Focus-Cybersecurity-red)
 ![Language](https://img.shields.io/badge/Language-C_/_ASM_/_Python-blue)
 ![Status](https://img.shields.io/badge/Status-Done-green)
