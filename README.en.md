@@ -1,12 +1,16 @@
 # ❄️ Snow Crash
-(42 São Paulo)
+![42 São Paulo](https://img.shields.io/badge/42-São_Paulo-black)
 
 Available in: [🇧🇷 Português](README.md)
 
-![42 São Paulo](https://img.shields.io/badge/42-São_Paulo-black)
 ![Security](https://img.shields.io/badge/Focus-Cybersecurity-red)
 ![Language](https://img.shields.io/badge/Language-C_/_ASM_/_Python-blue)
 ![Status](https://img.shields.io/badge/Status-Done-green)
+
+
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7405b024-064f-4530-b34c-135f205a6a57" alt="common_coren" width="200">
+</div>
 
 This project is a practical introduction to Cybersecurity in a **CTF (Capture The Flag)** format. The goal is to exploit vulnerabilities in a Linux system to escalate privileges, level by level, using reverse engineering, binary exploitation, and scripting techniques.
 
