@@ -8,6 +8,10 @@ Available in: [🇺🇸 English](README.en.md)
 ![Language](https://img.shields.io/badge/Language-C_/_ASM_/_Python-blue)
 ![Status](https://img.shields.io/badge/Status-Done-green)
 
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7405b024-064f-4530-b34c-135f205a6a57" alt="common_coren" width="200">
+</div>
+
 Este projeto é uma introdução prática à Segurança Cibernética no formato **CTF (Capture The Flag)**. O objetivo é explorar vulnerabilidades em um sistema Linux para escalar privilégios, nível por nível, utilizando técnicas de engenharia reversa, exploração de binários e scripting.
 
 ## 📜 Índice
